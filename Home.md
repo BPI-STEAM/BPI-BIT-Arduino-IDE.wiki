@@ -147,7 +147,7 @@ LED序号排布方式如下( 5 * 5)：
 
     - 当 ```get.exe``` 运行结束, 您应该在目录中看到以下文件
 
-        ![Step 4](Image/win-4.png)
+        ![Step 4](./Image/win-4.png)
 
 4. 插入BPI：BIT板并等待驱动程序安装（或手动安装） [Serial CH341](http://www.wch.cn/downloads/file/5.html) 
 5. 运行 `Arduino IDE`
