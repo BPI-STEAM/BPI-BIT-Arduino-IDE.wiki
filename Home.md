@@ -1,5 +1,7 @@
 Welcome to the BPI-BIT-Arduino-IDE wiki!
 
+![logo](./Image/logo.jpg)
+
 ## 0. BPI:bit板子介绍 
 
 本产品采用 ESP-WROOM-32 模组作为核心进行设计，支持Wi-Fi、蓝牙、BLE等多种无线通信方式。
@@ -131,32 +133,32 @@ LED序号排布方式如下( 5 * 5)：
 1. 下载并安装最新版本的Arduino IDE， ```Windows Installer``` from [arduino.cc](https://www.arduino.cc/en/Main/Software)
 2. 从 [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32)开源项目下载Arduino开发扩展包
 
-    ![Step 1](win-screenshots/win-1.png)
+    ![Step 1](./Image/win-1.png)
 
 3. 解压Arduino开发扩展包  ```[ARDUINO_SKETCHBOOK_DIR]/hardware/espressif/esp32```
     
     - ARDUINO_SKETCHBOOK_DIR: 一般情况下是 ```C:/Users/[YOUR_USER_NAME]/Documents/Arduino``` 并列在Arduino首选项中的“Sketchbook位置”下方。
         
-        ![Step 2](win-screenshots/win-2.png)
+        ![Step 2](./Image/win-2.png)
 
     - 依次打开目录 ```[ARDUINO_SKETCHBOOK_DIR]/hardware/espressif/esp32/tools``` 并且双击运行 ```get.exe```
         
-        ![Step 3](win-screenshots/win-3.png)
+        ![Step 3](./Image/win-3.png)
 
     - 当 ```get.exe``` 运行结束, 您应该在目录中看到以下文件
 
-        ![Step 4](win-screenshots/win-4.png)
+        ![Step 4](Image/win-4.png)
 
 4. 插入BPI：BIT板并等待驱动程序安装（或手动安装） [Serial CH341](http://www.wch.cn/downloads/file/5.html) 
 5. 运行 `Arduino IDE`
 6. 选择您的版型(BPI-BIT) ```Tools > Board``` menu
 
-    ![Step 5](win-screenshots/win-5.png)
+    ![Step 5](./Image/win-5.png)
 
 7. 选择BIT板所连接的COM端口，例如`COMx`
 8. 编译并上传您的工程代码 (BIT板设计有自动烧录电路，直接点击上传即可)
 
-    ![Arduino IDE Example](win-screenshots/arduino-ide.png)
+    ![Arduino IDE Example](./Image/arduino-ide.png)
 
 ## 3. Debian / Ubuntu OS安装说明
 
