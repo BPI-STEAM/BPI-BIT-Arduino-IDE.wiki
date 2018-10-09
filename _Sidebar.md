@@ -21,4 +21,7 @@ BPI-BIT Arduino IDE
 
 - ## [Mac OS安装说明](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki#3-mac-os%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
 
-- ## [Arduino IDE 安装库]()
+- ## [Arduino IDE 安装库](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki/Install_Lib#arduino-ide%E5%AE%89%E8%A3%85%E5%BA%93)
+  + #### [Arduino IDE 安装库方法1(通过Arduino IDE`管理库`工具)](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki/Install_Lib#0-arduino-ide-%E5%AE%89%E8%A3%85%E5%BA%93%E6%96%B9%E6%B3%951%E9%80%9A%E8%BF%87arduino-ide%E7%AE%A1%E7%90%86%E5%BA%93%E5%B7%A5%E5%85%B7)
+  + #### [Arduino IDE 安装库方法2(通过Arduino IDE安装ZIP库)](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki/Install_Lib#1-arduino-ide-%E5%AE%89%E8%A3%85%E5%BA%93%E6%96%B9%E6%B3%952%E9%80%9A%E8%BF%87arduino-ide%E5%AE%89%E8%A3%85zip%E5%BA%93)
+  + #### [Arduino IDE 安装库方法3(直接复制库文件夹至`libraries`目录)](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki/Install_Lib#2-arduino-ide-%E5%AE%89%E8%A3%85%E5%BA%93%E6%96%B9%E6%B3%953%E7%9B%B4%E6%8E%A5%E5%A4%8D%E5%88%B6%E5%BA%93%E6%96%87%E4%BB%B6%E5%A4%B9%E8%87%B3libraries%E7%9B%AE%E5%BD%95)
