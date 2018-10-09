@@ -20,3 +20,5 @@ BPI-BIT Arduino IDE
 - ## [Debian / Ubuntu OS安装说明](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki#3-debian--ubuntu-os%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
 
 - ## [Mac OS安装说明](https://github.com/BPI-STEAM/BPI-BIT-Arduino-IDE/wiki#3-mac-os%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
+
+- ## [Arduino IDE 安装库]()
